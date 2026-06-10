@@ -1,0 +1,27 @@
+# robots.txt
+User-agent: *
+Disallow: /config/
+Disallow: /includes/
+Disallow: /vendor/
+Disallow: /logs/
+Disallow: /cache/
+Disallow: /backups/
+Disallow: /auth/
+Disallow: /api/
+Disallow: /super_admin/
+Disallow: /org_admin/
+Disallow: /voter/
+Disallow: /assets/uploads/
+Disallow: /*.sql$
+Disallow: /*.log$
+Disallow: /error/
+
+# Allow indexing of public pages
+Allow: /index.php
+Allow: /assets/
+
+# Sitemap location
+Sitemap: https://yourdomain.com/sitemap.xml
+
+# Crawl delay
+Crawl-delay: 10

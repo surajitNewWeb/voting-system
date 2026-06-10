@@ -1,0 +1,265 @@
+[02-Jun-2026 08:00:51 UTC] PHP Warning:  require_once(C:\xampp\htdocs\voting-system\config/functions.php): Failed to open stream: No such file or directory in C:\xampp\htdocs\voting-system\config\config.php on line 47
+[02-Jun-2026 08:00:51 UTC] PHP Fatal error:  Uncaught Error: Failed opening required 'C:\xampp\htdocs\voting-system\config/functions.php' (include_path='C:\xampp\php\PEAR') in C:\xampp\htdocs\voting-system\config\config.php:47
+Stack trace:
+#0 C:\xampp\htdocs\voting-system\index.php(4): require_once()
+#1 {main}
+  thrown in C:\xampp\htdocs\voting-system\config\config.php on line 47
+[02-Jun-2026 08:01:26 UTC] PHP Warning:  require_once(C:\xampp\htdocs\voting-system\config/functions.php): Failed to open stream: No such file or directory in C:\xampp\htdocs\voting-system\config\config.php on line 46
+[02-Jun-2026 08:01:26 UTC] PHP Fatal error:  Uncaught Error: Failed opening required 'C:\xampp\htdocs\voting-system\config/functions.php' (include_path='C:\xampp\php\PEAR') in C:\xampp\htdocs\voting-system\config\config.php:46
+Stack trace:
+#0 C:\xampp\htdocs\voting-system\index.php(4): require_once()
+#1 {main}
+  thrown in C:\xampp\htdocs\voting-system\config\config.php on line 46
+[02-Jun-2026 08:01:27 UTC] PHP Warning:  require_once(C:\xampp\htdocs\voting-system\config/functions.php): Failed to open stream: No such file or directory in C:\xampp\htdocs\voting-system\config\config.php on line 46
+[02-Jun-2026 08:01:27 UTC] PHP Fatal error:  Uncaught Error: Failed opening required 'C:\xampp\htdocs\voting-system\config/functions.php' (include_path='C:\xampp\php\PEAR') in C:\xampp\htdocs\voting-system\config\config.php:46
+Stack trace:
+#0 C:\xampp\htdocs\voting-system\index.php(4): require_once()
+#1 {main}
+  thrown in C:\xampp\htdocs\voting-system\config\config.php on line 46
+[02-Jun-2026 08:01:27 UTC] PHP Warning:  require_once(C:\xampp\htdocs\voting-system\config/functions.php): Failed to open stream: No such file or directory in C:\xampp\htdocs\voting-system\config\config.php on line 46
+[02-Jun-2026 08:01:27 UTC] PHP Fatal error:  Uncaught Error: Failed opening required 'C:\xampp\htdocs\voting-system\config/functions.php' (include_path='C:\xampp\php\PEAR') in C:\xampp\htdocs\voting-system\config\config.php:46
+Stack trace:
+#0 C:\xampp\htdocs\voting-system\index.php(4): require_once()
+#1 {main}
+  thrown in C:\xampp\htdocs\voting-system\config\config.php on line 46
+[02-Jun-2026 08:01:57 UTC] PHP Warning:  require_once(C:\xampp\htdocs\voting-system\config/functions.php): Failed to open stream: No such file or directory in C:\xampp\htdocs\voting-system\config\config.php on line 46
+[02-Jun-2026 08:01:57 UTC] PHP Fatal error:  Uncaught Error: Failed opening required 'C:\xampp\htdocs\voting-system\config/functions.php' (include_path='C:\xampp\php\PEAR') in C:\xampp\htdocs\voting-system\config\config.php:46
+Stack trace:
+#0 C:\xampp\htdocs\voting-system\index.php(3): require_once()
+#1 {main}
+  thrown in C:\xampp\htdocs\voting-system\config\config.php on line 46
+[02-Jun-2026 08:01:58 UTC] PHP Warning:  require_once(C:\xampp\htdocs\voting-system\config/functions.php): Failed to open stream: No such file or directory in C:\xampp\htdocs\voting-system\config\config.php on line 46
+[02-Jun-2026 08:01:58 UTC] PHP Fatal error:  Uncaught Error: Failed opening required 'C:\xampp\htdocs\voting-system\config/functions.php' (include_path='C:\xampp\php\PEAR') in C:\xampp\htdocs\voting-system\config\config.php:46
+Stack trace:
+#0 C:\xampp\htdocs\voting-system\index.php(3): require_once()
+#1 {main}
+  thrown in C:\xampp\htdocs\voting-system\config\config.php on line 46
+[02-Jun-2026 08:01:59 UTC] PHP Warning:  require_once(C:\xampp\htdocs\voting-system\config/functions.php): Failed to open stream: No such file or directory in C:\xampp\htdocs\voting-system\config\config.php on line 46
+[02-Jun-2026 08:01:59 UTC] PHP Fatal error:  Uncaught Error: Failed opening required 'C:\xampp\htdocs\voting-system\config/functions.php' (include_path='C:\xampp\php\PEAR') in C:\xampp\htdocs\voting-system\config\config.php:46
+Stack trace:
+#0 C:\xampp\htdocs\voting-system\index.php(3): require_once()
+#1 {main}
+  thrown in C:\xampp\htdocs\voting-system\config\config.php on line 46
+[02-Jun-2026 08:02:00 UTC] PHP Warning:  require_once(C:\xampp\htdocs\voting-system\config/functions.php): Failed to open stream: No such file or directory in C:\xampp\htdocs\voting-system\config\config.php on line 46
+[02-Jun-2026 08:02:00 UTC] PHP Fatal error:  Uncaught Error: Failed opening required 'C:\xampp\htdocs\voting-system\config/functions.php' (include_path='C:\xampp\php\PEAR') in C:\xampp\htdocs\voting-system\config\config.php:46
+Stack trace:
+#0 C:\xampp\htdocs\voting-system\index.php(3): require_once()
+#1 {main}
+  thrown in C:\xampp\htdocs\voting-system\config\config.php on line 46
+[02-Jun-2026 08:02:09 UTC] PHP Warning:  require_once(C:\xampp\htdocs\voting-system\config/functions.php): Failed to open stream: No such file or directory in C:\xampp\htdocs\voting-system\config\config.php on line 46
+[02-Jun-2026 08:02:09 UTC] PHP Fatal error:  Uncaught Error: Failed opening required 'C:\xampp\htdocs\voting-system\config/functions.php' (include_path='C:\xampp\php\PEAR') in C:\xampp\htdocs\voting-system\config\config.php:46
+Stack trace:
+#0 C:\xampp\htdocs\voting-system\index.php(3): require_once()
+#1 {main}
+  thrown in C:\xampp\htdocs\voting-system\config\config.php on line 46
+[02-Jun-2026 08:05:29 UTC] PHP Warning:  require_once(C:\xampp\htdocs\voting-system\config/functions.php): Failed to open stream: No such file or directory in C:\xampp\htdocs\voting-system\config\config.php on line 46
+[02-Jun-2026 08:05:29 UTC] PHP Fatal error:  Uncaught Error: Failed opening required 'C:\xampp\htdocs\voting-system\config/functions.php' (include_path='C:\xampp\php\PEAR') in C:\xampp\htdocs\voting-system\config\config.php:46
+Stack trace:
+#0 C:\xampp\htdocs\voting-system\index.php(3): require_once()
+#1 {main}
+  thrown in C:\xampp\htdocs\voting-system\config\config.php on line 46
+[02-Jun-2026 08:05:29 UTC] PHP Warning:  require_once(C:\xampp\htdocs\voting-system\config/functions.php): Failed to open stream: No such file or directory in C:\xampp\htdocs\voting-system\config\config.php on line 46
+[02-Jun-2026 08:05:29 UTC] PHP Fatal error:  Uncaught Error: Failed opening required 'C:\xampp\htdocs\voting-system\config/functions.php' (include_path='C:\xampp\php\PEAR') in C:\xampp\htdocs\voting-system\config\config.php:46
+Stack trace:
+#0 C:\xampp\htdocs\voting-system\index.php(3): require_once()
+#1 {main}
+  thrown in C:\xampp\htdocs\voting-system\config\config.php on line 46
+[02-Jun-2026 08:05:30 UTC] PHP Warning:  require_once(C:\xampp\htdocs\voting-system\config/functions.php): Failed to open stream: No such file or directory in C:\xampp\htdocs\voting-system\config\config.php on line 46
+[02-Jun-2026 08:05:30 UTC] PHP Fatal error:  Uncaught Error: Failed opening required 'C:\xampp\htdocs\voting-system\config/functions.php' (include_path='C:\xampp\php\PEAR') in C:\xampp\htdocs\voting-system\config\config.php:46
+Stack trace:
+#0 C:\xampp\htdocs\voting-system\index.php(3): require_once()
+#1 {main}
+  thrown in C:\xampp\htdocs\voting-system\config\config.php on line 46
+[02-Jun-2026 08:05:30 UTC] PHP Warning:  require_once(C:\xampp\htdocs\voting-system\config/functions.php): Failed to open stream: No such file or directory in C:\xampp\htdocs\voting-system\config\config.php on line 46
+[02-Jun-2026 08:05:30 UTC] PHP Fatal error:  Uncaught Error: Failed opening required 'C:\xampp\htdocs\voting-system\config/functions.php' (include_path='C:\xampp\php\PEAR') in C:\xampp\htdocs\voting-system\config\config.php:46
+Stack trace:
+#0 C:\xampp\htdocs\voting-system\index.php(3): require_once()
+#1 {main}
+  thrown in C:\xampp\htdocs\voting-system\config\config.php on line 46
+[02-Jun-2026 08:05:30 UTC] PHP Warning:  require_once(C:\xampp\htdocs\voting-system\config/functions.php): Failed to open stream: No such file or directory in C:\xampp\htdocs\voting-system\config\config.php on line 46
+[02-Jun-2026 08:05:30 UTC] PHP Fatal error:  Uncaught Error: Failed opening required 'C:\xampp\htdocs\voting-system\config/functions.php' (include_path='C:\xampp\php\PEAR') in C:\xampp\htdocs\voting-system\config\config.php:46
+Stack trace:
+#0 C:\xampp\htdocs\voting-system\index.php(3): require_once()
+#1 {main}
+  thrown in C:\xampp\htdocs\voting-system\config\config.php on line 46
+[02-Jun-2026 08:05:31 UTC] PHP Warning:  require_once(C:\xampp\htdocs\voting-system\config/functions.php): Failed to open stream: No such file or directory in C:\xampp\htdocs\voting-system\config\config.php on line 46
+[02-Jun-2026 08:05:31 UTC] PHP Fatal error:  Uncaught Error: Failed opening required 'C:\xampp\htdocs\voting-system\config/functions.php' (include_path='C:\xampp\php\PEAR') in C:\xampp\htdocs\voting-system\config\config.php:46
+Stack trace:
+#0 C:\xampp\htdocs\voting-system\index.php(3): require_once()
+#1 {main}
+  thrown in C:\xampp\htdocs\voting-system\config\config.php on line 46
+[02-Jun-2026 08:05:31 UTC] PHP Warning:  require_once(C:\xampp\htdocs\voting-system\config/functions.php): Failed to open stream: No such file or directory in C:\xampp\htdocs\voting-system\config\config.php on line 46
+[02-Jun-2026 08:05:31 UTC] PHP Fatal error:  Uncaught Error: Failed opening required 'C:\xampp\htdocs\voting-system\config/functions.php' (include_path='C:\xampp\php\PEAR') in C:\xampp\htdocs\voting-system\config\config.php:46
+Stack trace:
+#0 C:\xampp\htdocs\voting-system\index.php(3): require_once()
+#1 {main}
+  thrown in C:\xampp\htdocs\voting-system\config\config.php on line 46
+[02-Jun-2026 08:05:31 UTC] PHP Warning:  require_once(C:\xampp\htdocs\voting-system\config/functions.php): Failed to open stream: No such file or directory in C:\xampp\htdocs\voting-system\config\config.php on line 46
+[02-Jun-2026 08:05:31 UTC] PHP Fatal error:  Uncaught Error: Failed opening required 'C:\xampp\htdocs\voting-system\config/functions.php' (include_path='C:\xampp\php\PEAR') in C:\xampp\htdocs\voting-system\config\config.php:46
+Stack trace:
+#0 C:\xampp\htdocs\voting-system\index.php(3): require_once()
+#1 {main}
+  thrown in C:\xampp\htdocs\voting-system\config\config.php on line 46
+[02-Jun-2026 08:05:32 UTC] PHP Warning:  require_once(C:\xampp\htdocs\voting-system\config/functions.php): Failed to open stream: No such file or directory in C:\xampp\htdocs\voting-system\config\config.php on line 46
+[02-Jun-2026 08:05:32 UTC] PHP Fatal error:  Uncaught Error: Failed opening required 'C:\xampp\htdocs\voting-system\config/functions.php' (include_path='C:\xampp\php\PEAR') in C:\xampp\htdocs\voting-system\config\config.php:46
+Stack trace:
+#0 C:\xampp\htdocs\voting-system\index.php(3): require_once()
+#1 {main}
+  thrown in C:\xampp\htdocs\voting-system\config\config.php on line 46
+[02-Jun-2026 08:05:41 UTC] PHP Warning:  require_once(C:\xampp\htdocs\voting-system\config/functions.php): Failed to open stream: No such file or directory in C:\xampp\htdocs\voting-system\config\config.php on line 46
+[02-Jun-2026 08:05:41 UTC] PHP Fatal error:  Uncaught Error: Failed opening required 'C:\xampp\htdocs\voting-system\config/functions.php' (include_path='C:\xampp\php\PEAR') in C:\xampp\htdocs\voting-system\config\config.php:46
+Stack trace:
+#0 C:\xampp\htdocs\voting-system\index.php(3): require_once()
+#1 {main}
+  thrown in C:\xampp\htdocs\voting-system\config\config.php on line 46
+[02-Jun-2026 08:06:11 UTC] PHP Warning:  require_once(C:\xampp\htdocs\voting-system\config/functions.php): Failed to open stream: No such file or directory in C:\xampp\htdocs\voting-system\config\config.php on line 46
+[02-Jun-2026 08:06:11 UTC] PHP Fatal error:  Uncaught Error: Failed opening required 'C:\xampp\htdocs\voting-system\config/functions.php' (include_path='C:\xampp\php\PEAR') in C:\xampp\htdocs\voting-system\config\config.php:46
+Stack trace:
+#0 C:\xampp\htdocs\voting-system\auth\login.php(3): require_once()
+#1 {main}
+  thrown in C:\xampp\htdocs\voting-system\config\config.php on line 46
+[02-Jun-2026 08:16:36 UTC] PHP Warning:  require_once(C:\xampp\htdocs\voting-system\config/functions.php): Failed to open stream: No such file or directory in C:\xampp\htdocs\voting-system\config\config.php on line 60
+[02-Jun-2026 08:16:36 UTC] PHP Fatal error:  Uncaught Error: Failed opening required 'C:\xampp\htdocs\voting-system\config/functions.php' (include_path='C:\xampp\php\PEAR') in C:\xampp\htdocs\voting-system\config\config.php:60
+Stack trace:
+#0 C:\xampp\htdocs\voting-system\auth\login.php(3): require_once()
+#1 {main}
+  thrown in C:\xampp\htdocs\voting-system\config\config.php on line 60
+[02-Jun-2026 08:25:03 UTC] PHP Fatal error:  Uncaught Error: Undefined constant chillerlan\QRCode\QRCode::OUTPUT_IMAGE_PNG in C:\xampp\htdocs\voting-system\config\config.php:180
+Stack trace:
+#0 C:\xampp\htdocs\voting-system\auth\register.php(111): generateQRCode('{"voter_id":"VT...', 'VTR_6a1e935f254...')
+#1 {main}
+  thrown in C:\xampp\htdocs\voting-system\config\config.php on line 180
+[02-Jun-2026 08:41:28 UTC] PHP Fatal error:  Cannot redeclare isLoggedIn() (previously declared in C:\xampp\htdocs\voting-system\config\config.php:64) in C:\xampp\htdocs\voting-system\config\functions.php on line 5
+[02-Jun-2026 14:15:25 Asia/Kolkata] PHP Warning:  ini_set(): Session ini settings cannot be changed when a session is active in C:\xampp\htdocs\voting-system\config\config.php on line 56
+[02-Jun-2026 14:15:25 Asia/Kolkata] PHP Warning:  ini_set(): Session ini settings cannot be changed when a session is active in C:\xampp\htdocs\voting-system\config\config.php on line 57
+[02-Jun-2026 14:15:25 Asia/Kolkata] PHP Warning:  ini_set(): Session ini settings cannot be changed when a session is active in C:\xampp\htdocs\voting-system\config\config.php on line 58
+[02-Jun-2026 14:15:25 Asia/Kolkata] PHP Warning:  ini_set(): Session ini settings cannot be changed when a session is active in C:\xampp\htdocs\voting-system\config\config.php on line 59
+[02-Jun-2026 14:15:25 Asia/Kolkata] PHP Fatal error:  Uncaught Error: Class "Database" not found in C:\xampp\htdocs\voting-system\config\config.php:104
+Stack trace:
+#0 C:\xampp\htdocs\voting-system\auth\login.php(3): require_once()
+#1 {main}
+  thrown in C:\xampp\htdocs\voting-system\config\config.php on line 104
+[02-Jun-2026 14:16:33 Asia/Kolkata] PHP Warning:  ini_set(): Session ini settings cannot be changed when a session is active in C:\xampp\htdocs\voting-system\config\config.php on line 56
+[02-Jun-2026 14:16:33 Asia/Kolkata] PHP Warning:  ini_set(): Session ini settings cannot be changed when a session is active in C:\xampp\htdocs\voting-system\config\config.php on line 57
+[02-Jun-2026 14:16:33 Asia/Kolkata] PHP Warning:  ini_set(): Session ini settings cannot be changed when a session is active in C:\xampp\htdocs\voting-system\config\config.php on line 58
+[02-Jun-2026 14:16:33 Asia/Kolkata] PHP Warning:  ini_set(): Session ini settings cannot be changed when a session is active in C:\xampp\htdocs\voting-system\config\config.php on line 59
+[02-Jun-2026 14:16:33 Asia/Kolkata] PHP Fatal error:  Uncaught Error: Class "Database" not found in C:\xampp\htdocs\voting-system\config\config.php:104
+Stack trace:
+#0 C:\xampp\htdocs\voting-system\auth\login.php(3): require_once()
+#1 {main}
+  thrown in C:\xampp\htdocs\voting-system\config\config.php on line 104
+[02-Jun-2026 14:16:43 Asia/Kolkata] PHP Warning:  ini_set(): Session ini settings cannot be changed when a session is active in C:\xampp\htdocs\voting-system\config\config.php on line 56
+[02-Jun-2026 14:16:43 Asia/Kolkata] PHP Warning:  ini_set(): Session ini settings cannot be changed when a session is active in C:\xampp\htdocs\voting-system\config\config.php on line 57
+[02-Jun-2026 14:16:43 Asia/Kolkata] PHP Warning:  ini_set(): Session ini settings cannot be changed when a session is active in C:\xampp\htdocs\voting-system\config\config.php on line 58
+[02-Jun-2026 14:16:43 Asia/Kolkata] PHP Warning:  ini_set(): Session ini settings cannot be changed when a session is active in C:\xampp\htdocs\voting-system\config\config.php on line 59
+[02-Jun-2026 14:16:43 Asia/Kolkata] PHP Fatal error:  Uncaught Error: Class "Database" not found in C:\xampp\htdocs\voting-system\config\config.php:104
+Stack trace:
+#0 C:\xampp\htdocs\voting-system\auth\login.php(3): require_once()
+#1 {main}
+  thrown in C:\xampp\htdocs\voting-system\config\config.php on line 104
+[02-Jun-2026 14:16:52 Asia/Kolkata] PHP Warning:  ini_set(): Session ini settings cannot be changed when a session is active in C:\xampp\htdocs\voting-system\config\config.php on line 56
+[02-Jun-2026 14:16:52 Asia/Kolkata] PHP Warning:  ini_set(): Session ini settings cannot be changed when a session is active in C:\xampp\htdocs\voting-system\config\config.php on line 57
+[02-Jun-2026 14:16:52 Asia/Kolkata] PHP Warning:  ini_set(): Session ini settings cannot be changed when a session is active in C:\xampp\htdocs\voting-system\config\config.php on line 58
+[02-Jun-2026 14:16:52 Asia/Kolkata] PHP Warning:  ini_set(): Session ini settings cannot be changed when a session is active in C:\xampp\htdocs\voting-system\config\config.php on line 59
+[02-Jun-2026 14:16:52 Asia/Kolkata] PHP Fatal error:  Uncaught Error: Class "Database" not found in C:\xampp\htdocs\voting-system\config\config.php:104
+Stack trace:
+#0 C:\xampp\htdocs\voting-system\auth\login.php(3): require_once()
+#1 {main}
+  thrown in C:\xampp\htdocs\voting-system\config\config.php on line 104
+[02-Jun-2026 14:17:06 Asia/Kolkata] PHP Warning:  ini_set(): Session ini settings cannot be changed when a session is active in C:\xampp\htdocs\voting-system\config\config.php on line 56
+[02-Jun-2026 14:17:06 Asia/Kolkata] PHP Warning:  ini_set(): Session ini settings cannot be changed when a session is active in C:\xampp\htdocs\voting-system\config\config.php on line 57
+[02-Jun-2026 14:17:06 Asia/Kolkata] PHP Warning:  ini_set(): Session ini settings cannot be changed when a session is active in C:\xampp\htdocs\voting-system\config\config.php on line 58
+[02-Jun-2026 14:17:06 Asia/Kolkata] PHP Warning:  ini_set(): Session ini settings cannot be changed when a session is active in C:\xampp\htdocs\voting-system\config\config.php on line 59
+[02-Jun-2026 14:17:06 Asia/Kolkata] PHP Fatal error:  Uncaught Error: Class "Database" not found in C:\xampp\htdocs\voting-system\config\config.php:104
+Stack trace:
+#0 C:\xampp\htdocs\voting-system\auth\login.php(3): require_once()
+#1 {main}
+  thrown in C:\xampp\htdocs\voting-system\config\config.php on line 104
+[02-Jun-2026 14:19:12 Asia/Kolkata] PHP Warning:  ini_set(): Session ini settings cannot be changed when a session is active in C:\xampp\htdocs\voting-system\config\config.php on line 56
+[02-Jun-2026 14:19:12 Asia/Kolkata] PHP Warning:  ini_set(): Session ini settings cannot be changed when a session is active in C:\xampp\htdocs\voting-system\config\config.php on line 57
+[02-Jun-2026 14:19:12 Asia/Kolkata] PHP Warning:  ini_set(): Session ini settings cannot be changed when a session is active in C:\xampp\htdocs\voting-system\config\config.php on line 58
+[02-Jun-2026 14:19:12 Asia/Kolkata] PHP Warning:  ini_set(): Session ini settings cannot be changed when a session is active in C:\xampp\htdocs\voting-system\config\config.php on line 59
+[02-Jun-2026 14:19:12 Asia/Kolkata] PHP Fatal error:  Uncaught Error: Class "Database" not found in C:\xampp\htdocs\voting-system\config\config.php:104
+Stack trace:
+#0 C:\xampp\htdocs\voting-system\auth\login.php(3): require_once()
+#1 {main}
+  thrown in C:\xampp\htdocs\voting-system\config\config.php on line 104
+[02-Jun-2026 14:19:52 Asia/Kolkata] PHP Warning:  ini_set(): Session ini settings cannot be changed when a session is active in C:\xampp\htdocs\voting-system\config\config.php on line 56
+[02-Jun-2026 14:19:52 Asia/Kolkata] PHP Warning:  ini_set(): Session ini settings cannot be changed when a session is active in C:\xampp\htdocs\voting-system\config\config.php on line 57
+[02-Jun-2026 14:19:52 Asia/Kolkata] PHP Warning:  ini_set(): Session ini settings cannot be changed when a session is active in C:\xampp\htdocs\voting-system\config\config.php on line 58
+[02-Jun-2026 14:19:52 Asia/Kolkata] PHP Warning:  ini_set(): Session ini settings cannot be changed when a session is active in C:\xampp\htdocs\voting-system\config\config.php on line 59
+[02-Jun-2026 14:19:52 Asia/Kolkata] PHP Fatal error:  Uncaught Error: Class "Database" not found in C:\xampp\htdocs\voting-system\config\config.php:104
+Stack trace:
+#0 C:\xampp\htdocs\voting-system\auth\login.php(3): require_once()
+#1 {main}
+  thrown in C:\xampp\htdocs\voting-system\config\config.php on line 104
+[02-Jun-2026 14:20:25 Asia/Kolkata] PHP Warning:  ini_set(): Session ini settings cannot be changed when a session is active in C:\xampp\htdocs\voting-system\config\config.php on line 56
+[02-Jun-2026 14:20:25 Asia/Kolkata] PHP Warning:  ini_set(): Session ini settings cannot be changed when a session is active in C:\xampp\htdocs\voting-system\config\config.php on line 57
+[02-Jun-2026 14:20:25 Asia/Kolkata] PHP Warning:  ini_set(): Session ini settings cannot be changed when a session is active in C:\xampp\htdocs\voting-system\config\config.php on line 58
+[02-Jun-2026 14:20:25 Asia/Kolkata] PHP Warning:  ini_set(): Session ini settings cannot be changed when a session is active in C:\xampp\htdocs\voting-system\config\config.php on line 59
+[02-Jun-2026 14:20:25 Asia/Kolkata] PHP Fatal error:  Uncaught Error: Class "Database" not found in C:\xampp\htdocs\voting-system\config\config.php:104
+Stack trace:
+#0 C:\xampp\htdocs\voting-system\index.php(3): require_once()
+#1 {main}
+  thrown in C:\xampp\htdocs\voting-system\config\config.php on line 104
+[02-Jun-2026 14:20:58 Asia/Kolkata] PHP Warning:  ini_set(): Session ini settings cannot be changed when a session is active in C:\xampp\htdocs\voting-system\config\config.php on line 56
+[02-Jun-2026 14:20:58 Asia/Kolkata] PHP Warning:  ini_set(): Session ini settings cannot be changed when a session is active in C:\xampp\htdocs\voting-system\config\config.php on line 57
+[02-Jun-2026 14:20:58 Asia/Kolkata] PHP Warning:  ini_set(): Session ini settings cannot be changed when a session is active in C:\xampp\htdocs\voting-system\config\config.php on line 58
+[02-Jun-2026 14:20:58 Asia/Kolkata] PHP Warning:  ini_set(): Session ini settings cannot be changed when a session is active in C:\xampp\htdocs\voting-system\config\config.php on line 59
+[02-Jun-2026 14:20:58 Asia/Kolkata] PHP Fatal error:  Uncaught Error: Class "Database" not found in C:\xampp\htdocs\voting-system\config\config.php:104
+Stack trace:
+#0 C:\xampp\htdocs\voting-system\test.php(15): require_once()
+#1 {main}
+  thrown in C:\xampp\htdocs\voting-system\config\config.php on line 104
+[02-Jun-2026 14:21:43 Asia/Kolkata] PHP Warning:  ini_set(): Session ini settings cannot be changed when a session is active in C:\xampp\htdocs\voting-system\config\config.php on line 56
+[02-Jun-2026 14:21:43 Asia/Kolkata] PHP Warning:  ini_set(): Session ini settings cannot be changed when a session is active in C:\xampp\htdocs\voting-system\config\config.php on line 57
+[02-Jun-2026 14:21:43 Asia/Kolkata] PHP Warning:  ini_set(): Session ini settings cannot be changed when a session is active in C:\xampp\htdocs\voting-system\config\config.php on line 58
+[02-Jun-2026 14:21:43 Asia/Kolkata] PHP Warning:  ini_set(): Session ini settings cannot be changed when a session is active in C:\xampp\htdocs\voting-system\config\config.php on line 59
+[02-Jun-2026 14:21:43 Asia/Kolkata] PHP Fatal error:  Uncaught Error: Class "Database" not found in C:\xampp\htdocs\voting-system\config\config.php:104
+Stack trace:
+#0 C:\xampp\htdocs\voting-system\test.php(15): require_once()
+#1 {main}
+  thrown in C:\xampp\htdocs\voting-system\config\config.php on line 104
+[02-Jun-2026 14:21:44 Asia/Kolkata] PHP Warning:  ini_set(): Session ini settings cannot be changed when a session is active in C:\xampp\htdocs\voting-system\config\config.php on line 56
+[02-Jun-2026 14:21:44 Asia/Kolkata] PHP Warning:  ini_set(): Session ini settings cannot be changed when a session is active in C:\xampp\htdocs\voting-system\config\config.php on line 57
+[02-Jun-2026 14:21:44 Asia/Kolkata] PHP Warning:  ini_set(): Session ini settings cannot be changed when a session is active in C:\xampp\htdocs\voting-system\config\config.php on line 58
+[02-Jun-2026 14:21:44 Asia/Kolkata] PHP Warning:  ini_set(): Session ini settings cannot be changed when a session is active in C:\xampp\htdocs\voting-system\config\config.php on line 59
+[02-Jun-2026 14:21:44 Asia/Kolkata] PHP Fatal error:  Uncaught Error: Class "Database" not found in C:\xampp\htdocs\voting-system\config\config.php:104
+Stack trace:
+#0 C:\xampp\htdocs\voting-system\index.php(3): require_once()
+#1 {main}
+  thrown in C:\xampp\htdocs\voting-system\config\config.php on line 104
+[02-Jun-2026 14:21:45 Asia/Kolkata] PHP Warning:  ini_set(): Session ini settings cannot be changed when a session is active in C:\xampp\htdocs\voting-system\config\config.php on line 56
+[02-Jun-2026 14:21:45 Asia/Kolkata] PHP Warning:  ini_set(): Session ini settings cannot be changed when a session is active in C:\xampp\htdocs\voting-system\config\config.php on line 57
+[02-Jun-2026 14:21:45 Asia/Kolkata] PHP Warning:  ini_set(): Session ini settings cannot be changed when a session is active in C:\xampp\htdocs\voting-system\config\config.php on line 58
+[02-Jun-2026 14:21:45 Asia/Kolkata] PHP Warning:  ini_set(): Session ini settings cannot be changed when a session is active in C:\xampp\htdocs\voting-system\config\config.php on line 59
+[02-Jun-2026 14:21:45 Asia/Kolkata] PHP Fatal error:  Uncaught Error: Class "Database" not found in C:\xampp\htdocs\voting-system\config\config.php:104
+Stack trace:
+#0 C:\xampp\htdocs\voting-system\index.php(3): require_once()
+#1 {main}
+  thrown in C:\xampp\htdocs\voting-system\config\config.php on line 104
+[02-Jun-2026 14:21:46 Asia/Kolkata] PHP Warning:  ini_set(): Session ini settings cannot be changed when a session is active in C:\xampp\htdocs\voting-system\config\config.php on line 56
+[02-Jun-2026 14:21:46 Asia/Kolkata] PHP Warning:  ini_set(): Session ini settings cannot be changed when a session is active in C:\xampp\htdocs\voting-system\config\config.php on line 57
+[02-Jun-2026 14:21:46 Asia/Kolkata] PHP Warning:  ini_set(): Session ini settings cannot be changed when a session is active in C:\xampp\htdocs\voting-system\config\config.php on line 58
+[02-Jun-2026 14:21:46 Asia/Kolkata] PHP Warning:  ini_set(): Session ini settings cannot be changed when a session is active in C:\xampp\htdocs\voting-system\config\config.php on line 59
+[02-Jun-2026 14:21:46 Asia/Kolkata] PHP Fatal error:  Uncaught Error: Class "Database" not found in C:\xampp\htdocs\voting-system\config\config.php:104
+Stack trace:
+#0 C:\xampp\htdocs\voting-system\index.php(3): require_once()
+#1 {main}
+  thrown in C:\xampp\htdocs\voting-system\config\config.php on line 104
+[02-Jun-2026 08:51:56 UTC] PHP Fatal error:  Cannot redeclare isLoggedIn() (previously declared in C:\xampp\htdocs\voting-system\config\config.php:64) in C:\xampp\htdocs\voting-system\config\functions.php on line 5
+[02-Jun-2026 08:54:50 UTC] PHP Fatal error:  Cannot redeclare isLoggedIn() (previously declared in C:\xampp\htdocs\voting-system\config\config.php:64) in C:\xampp\htdocs\voting-system\config\functions.php on line 10
+[02-Jun-2026 14:53:38 Asia/Kolkata] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in C:\xampp\htdocs\voting-system\org_admin\dashboard.php on line 187
+[02-Jun-2026 15:14:15 Asia/Kolkata] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in C:\xampp\htdocs\voting-system\org_admin\dashboard.php on line 187
+[02-Jun-2026 15:17:05 Asia/Kolkata] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in C:\xampp\htdocs\voting-system\org_admin\dashboard.php on line 187
+[04-Jun-2026 12:24:23 Asia/Kolkata] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in C:\xampp\htdocs\voting-system\org_admin\dashboard.php on line 187
+[04-Jun-2026 18:15:01 Asia/Kolkata] PHP Fatal error:  Uncaught PDOException: SQLSTATE[HY093]: Invalid parameter number in C:\xampp\htdocs\voting-system\auth\ajax_register.php:71
+Stack trace:
+#0 C:\xampp\htdocs\voting-system\auth\ajax_register.php(71): PDOStatement->execute(Array)
+#1 {main}
+  thrown in C:\xampp\htdocs\voting-system\auth\ajax_register.php on line 71
+[04-Jun-2026 18:15:25 Asia/Kolkata] PHP Fatal error:  Uncaught PDOException: SQLSTATE[HY093]: Invalid parameter number in C:\xampp\htdocs\voting-system\auth\ajax_register.php:71
+Stack trace:
+#0 C:\xampp\htdocs\voting-system\auth\ajax_register.php(71): PDOStatement->execute(Array)
+#1 {main}
+  thrown in C:\xampp\htdocs\voting-system\auth\ajax_register.php on line 71
